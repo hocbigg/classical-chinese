@@ -1,41 +1,362 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="light dark">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
 
-<title>Advanced Topics</title>
-<link rel="stylesheet" href="/classical-chinese/style.css">
-<meta name="description" content="">
+  <title>Advanced Topics in Classical Chinese</title>
+  <meta name="description" content="Advanced Topics in Classical Chinese curriculum by hocbigg.">
+  <meta name="author" content="hocbigg">
 
-<link rel="canonical" href="https://hocbigg.github.io/classical-chinese/">
+  <link rel="canonical" href="https://hocbigg.github.io/classical-chinese/advanced_topics.html">
+  <meta property="og:title" content="Advanced Topics in Classical Chinese">
+  <meta property="og:description" content="Advanced Topics in Classical Chinese curriculum by hocbigg.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://hocbigg.github.io/classical-chinese/advanced_topics.html">
+  <link rel="icon" href="https://hocbigg.github.io/images/favicon.ico">
 
-<meta property="og:title" content="Advanced Topics">
-<meta property="og:description" content="">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://hocbigg.github.io/classical-chinese/">
-<meta name="author" content="hocbigg">
-<link rel="icon" href="https://hocbigg.github.io/images/favicon.ico">
+  <style>
+:root {
+  color-scheme: light dark;
+
+  --bg: #ffffff;
+  --fg: #1a1a1a;
+  --muted: #595959;
+  --border: #e0e0e0;
+  --th-bg: #f6f8fa;
+  --code-bg: #f4f4f4;
+  --link: #0969da;
+  --focus-ring: #0969da;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0d1117;
+    --fg: #e6edf3;
+    --muted: #8b949e;
+    --border: #30363d;
+    --th-bg: #161b22;
+    --code-bg: #161b22;
+    --link: #58a6ff;
+    --focus-ring: #58a6ff;
+  }
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 1.5rem auto;
+  max-width: 60rem;
+  padding: 0 1rem 3.5rem;
+  background-color: var(--bg);
+  color: var(--fg);
+  font: 1.15rem/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  
+  /* Cú pháp hiện đại thay thế cho word-wrap */
+  overflow-wrap: break-word;
+}
+
+.site-header {
+  margin-bottom: 2.5rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 1rem;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  gap: 0.5rem 1.25rem;
+  font-size: 1rem;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--muted);
+  font-weight: 500;
+}
+
+nav a:hover, 
+nav a:focus-visible {
+  color: var(--fg);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+nav .nav-brand {
+  color: var(--fg);
+  font-weight: 700;
+  margin-right: 0.5rem;
+}
+
+.skip-link {
+  position: absolute;
+  transform: translateY(-150%);
+  left: 1rem;
+  background: var(--fg);
+  color: var(--bg);
+  padding: 0.5rem 1rem;
+  z-index: 100;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 4px;
+  transition: transform 0.2s ease;
+}
+
+.skip-link:focus {
+  transform: translateY(1rem);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 3px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  line-height: 1.3;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  color: var(--fg);
+  font-weight: 600;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-top: 0;
+}
+
+h2 {
+  font-size: 2rem;
+  padding-bottom: 0.3em;
+  border-bottom: 1px solid var(--border);
+}
+
+h3 {
+  font-size: 1.5rem;
+}
+
+h4 {
+  font-size: 1.25rem;
+}
+
+h5 {
+  font-size: 1.15rem;
+}
+
+h6 {
+  font-size: 1rem;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+p, ul, ol, blockquote, table {
+  margin-top: 0;
+  margin-bottom: 1.25rem;
+}
+
+li > ul,
+li > ol {
+  margin-top: 0.25rem;
+  margin-bottom: 0;
+}
+
+li {
+  margin-bottom: 0.25rem;
+}
+
+a {
+  color: var(--link);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+a:has(img) {
+  text-decoration: none;
+}
+
+.page-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.page-header .page-subtitle {
+  color: var(--muted);
+  font-size: 1.15rem;
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.page-header img {
+  margin: 0 auto 1rem;
+  display: block;
+}
+
+code {
+  font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+  font-size: 0.875em;
+  background-color: var(--code-bg);
+  padding: 0.2em 0.4em;
+  border-radius: 4px;
+  border: 1px solid var(--border);
+}
+
+pre {
+  background-color: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 1rem;
+  overflow-x: auto;
+  tab-size: 2;
+}
+
+pre code {
+  background: transparent;
+  padding: 0;
+  border: none;
+  font-size: 0.9rem;
+  border-radius: 0;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+  margin-bottom: 1.5rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+th, td {
+  border: 1px solid var(--border);
+  padding: 0.6rem 0.75rem;
+  vertical-align: top;
+}
+
+th {
+  background-color: var(--th-bg);
+  font-weight: 600;
+}
+
+blockquote {
+  margin-inline: 0;
+  border-left: 4px solid var(--border);
+  padding-left: 1rem;
+  color: var(--muted);
+  font-style: italic;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  body {
+    max-width: none;
+    color: #000;
+    background: #fff;
+  }
+  .skip-link, nav {
+    display: none;
+  }
+}
+  </style>
 </head>
-
 <body>
 
-<nav>
-<a href="/">Hocbigg</a>
-<a href="/classical-chinese/">Classical-Chinese</a>
-<a href="/classical-chinese/advanced_topics.html">Advanced Topics</a>
-<a href="/classical-chinese/extras/courses.html">Extra Courses</a>
-<a href="/classical-chinese/extras/readings.html">Extra Reading</a>
-<a href="https://github.com/hocbigg/classical-chinese/" target="_blank">View on Github</a>
-</nav>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
-<main>
-<article>
+  <header class="site-header">
+    <nav aria-label="Main Navigation">
+    <ul>
+      <li><a href="https://hocbigg.github.io/" class="nav-brand">Hocbigg</a></li>
+      <li><a href="/classical-chinese/">Classical Chinese</a></li>
+      <li><a href="/classical-chinese/advanced_topics.html">Advanced Topics</a></li>
+      <li><a href="/classical-chinese/extras/readings.html">Extra Readings</a></li>
+      <li><a href="/classical-chinese/extras/courses.html">Extra Courses</a></li>
+      <li><a href="/classical-chinese/resources.html">Resources</a></li>
+      <li><a href="https://github.com/hocbigg/classical-chinese" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> (opens in new tab)</span></a></li>
+    </ul>
+    </nav>
+  </header>
 
-<h1 id="advanced-topics">Advanced Topics</h1>
-</article>
-</main>
+  <main id="main-content">
+    <article>
+
+<h1 id="advanced-topics-in-classical-chinese">Advanced Topics in Classical Chinese</h1>
+<p>This advanced curriculum is designed for learners who have completed foundational training in Classical Chinese grammar, syntax, and canon, and are ready to specialize in advanced Sinological subfields. Rather than attempting to complete every track, you should select one or two tracks aligned with your specific research interests, whether in primary manuscript analysis, historical phonology, traditional philology, regional Sinitic registers, or computational methods.</p>
+<ul>
+<li><a href="#paleography-epigraphy-and-early-excavated-texts">Paleography, Epigraphy, and Early Excavated Texts</a> - Deciphers archaic script stages on oracle bones, ritual bronze vessels, and Warring States bamboo and silk manuscripts.</li>
+<li><a href="#historical-phonology-and-sinological-linguistics">Historical Phonology and Sinological Linguistics</a> - Reconstructs the phonetic systems, rhyming categories, and syntactic transformations from Old Chinese through Middle Chinese.</li>
+<li><a href="#textual-criticism-philology-and-commentarial-exegesis">Textual Criticism, Philology, and Commentarial Exegesis</a> - Teaches traditional and modern methods of textual collation (jiaokanxue), Qing evidential scholarship (kaozhengxue), and canonical commentarial layers.</li>
+<li><a href="#medieval-sinitic-buddhist-translation-and-the-sinosphere">Medieval Sinitic, Buddhist Translation, and the Sinosphere</a> - Explores non-standard registers, Buddhist translation syntax, Dunhuang vernacular manuscripts, and Literary Sinitic across East Asia.</li>
+<li><a href="#digital-sinology-computational-philology-and-spatial-analysis">Digital Sinology, Computational Philology, and Spatial Analysis</a> - Applies programmatic text mining, named-entity recognition, prosopographical database querying, and historical GIS to classical textual corpora.</li>
+</ul>
+<h2 id="paleography-epigraphy-and-early-excavated-texts">Paleography, Epigraphy, and Early Excavated Texts</h2>
+<p>This track trains researchers to read, transcribe, and analyze primary archaeological materials prior to script standardization into clerical and standard scripts.</p>
+<p>Oracle Bone Inscriptions (Jiaguwen): <a href="https://archive.org/details/sourcesofshanghi0000keig" target="_blank" rel="noopener noreferrer">Sources of Shang History: The Oracle-Bone Inscriptions of Bronze Age China (David N. Keightley, University of California Press)</a> - The canonical manual for deciphering divination cracks, reading Shang grammatical formulas, and interpreting the earliest extant Chinese script.</p>
+<p>Bronze Epigraphy (Jinwen): <a href="https://books.google.com/books?isbn=9780520070288" target="_blank" rel="noopener noreferrer">Sources of Western Zhou History: Inscribed Bronze Vessels (Edward L. Shaughnessy, University of California Press)</a> - A foundational guide to reading Western Zhou bronze inscriptions, detailing vessel types, formulaic grammar, dating methods, and ritual rhetoric.</p>
+<p>Warring States Bamboo and Silk Manuscripts: <a href="https://archive.org/details/rewritingearlych0000shau" target="_blank" rel="noopener noreferrer">Rewriting Early Chinese Texts (Edward L. Shaughnessy, State University of New York Press)</a> - An essential study on how excavated bamboo strips alter our understanding of textual formation, scribal transmission, and early philosophical variation.</p>
+<p>Paleographic Script Evolution: <a href="https://books.google.com/books?isbn=9781557290717" target="_blank" rel="noopener noreferrer">Chinese Writing (Qiu Xigui, trans. Gilbert L. Mattos and Jerry Norman, Society for the Study of Early China)</a> - The definitive masterwork on Chinese paleography, structural analysis of character formation, graphic variation, and phonetic loan usage across script stages.</p>
+<h2 id="historical-phonology-and-sinological-linguistics">Historical Phonology and Sinological Linguistics</h2>
+<p>This track investigates the sound systems, archaic rhyming categories, and syntactic evolution of the Chinese language from early antiquity through the medieval period.</p>
+<p>Middle Chinese Phonology and Rhyme Tables: <a href="https://books.google.com/books?isbn=9780774801928" target="_blank" rel="noopener noreferrer">Middle Chinese: A Study in Historical Phonology (Edwin G. Pulleyblank, UBC Press)</a> - The foundational monograph analyzing the Qieyun tradition, fanqie spelling, rhyme tables, and reconstructed phonetic values of medieval Chinese.</p>
+<p>Old Chinese Reconstruction and Archaic Rhymes: <a href="https://books.google.com/books?isbn=9780199945375" target="_blank" rel="noopener noreferrer">Old Chinese: A New Reconstruction (William H. Baxter and Laurent Sagart, Oxford University Press)</a> - The authoritative modern six-vowel reconstruction of early Chinese phonology, root morphology, and Shijing rhyme categories.</p>
+<p>Old Chinese Reconstruction and Archaic Rhymes: <a href="https://www.youtube.com/watch?v=CBkjZAfvIBA" target="_blank" rel="noopener noreferrer">Chinese Historical Phonology (Guillaume Jacques and Nathan W. Hill, Leiden University / YouTube)</a> - An open recorded lecture series providing systematic university instruction on internal reconstruction, phonetic series (xiesheng), and Old Chinese onsets and codas.</p>
+<p>Historical Syntax and Classical Semantics: <a href="https://archive.org/details/science-civilisation-china-vol-7-part-1" target="_blank" rel="noopener noreferrer">Language and Logic (Christoph Harbsmeier, Cambridge University Press)</a> - Volume 7, Part 1 of Joseph Needham's Science and Civilisation in China, providing an exhaustive account of classical grammar, quantification, negation, and semantic logic.</p>
+<h2 id="textual-criticism-philology-and-commentarial-exegesis">Textual Criticism, Philology, and Commentarial Exegesis</h2>
+<p>This track equips scholars with traditional and modern philological methodologies to evaluate woodblock editions, identify scribal corruption, and navigate classical commentarial layers.</p>
+<p>Textual Collation and Edition Studies (Jiaokanxue): <a href="https://books.google.com/books?isbn=9780674067158" target="_blank" rel="noopener noreferrer">Chinese History: A New Manual (Endymion Wilkinson, Harvard University Asia Center)</a> - The indispensable Sinological manual whose chapters on traditional book culture, collation techniques, and error typology establish practical philological competence.</p>
+<p>Qing Evidential Scholarship (Kaozhengxue): <a href="https://books.google.com/books?isbn=9780674005914" target="_blank" rel="noopener noreferrer">From Philosophy to Philology: Intellectual and Social Aspects of Change in Late Imperial China (Benjamin A. Elman, Harvard University Asia Center)</a> - The definitive intellectual history analyzing how high-Qing scholars developed rigorous phonological, epigraphic, and historical-critical methods to recover ancient meanings.</p>
+<p>Commentarial Systems of the Thirteen Classics: <a href="https://books.google.com/books?isbn=9780300081855" target="_blank" rel="noopener noreferrer">The Five "Confucian" Classics (Michael Nylan, Yale University Press)</a> - An authoritative structural analysis of the core canon, tracing how Han-Tang subcommentaries (shu) and Song Neo-Confucian commentaries transformed textual interpretation.</p>
+<h2 id="medieval-sinitic-buddhist-translation-and-the-sinosphere">Medieval Sinitic, Buddhist Translation, and the Sinosphere</h2>
+<p>This track explores Classical Chinese as a dynamic transnational medium, focusing on Buddhist translation registers, Dunhuang vernacular manuscripts, and Literary Sinitic across East Asia.</p>
+<p>Buddhist Translation Idioms: <a href="https://books.google.com/books?isbn=9784904234006" target="_blank" rel="noopener noreferrer">A Guide to the Earliest Chinese Buddhist Translations (Jan Nattier, International Research Institute for Advanced Buddhology, Soka University)</a> - A masterly philological guide establishing precise lexical and syntactical criteria for analyzing early medieval translation idioms and dating texts.</p>
+<p>Buddhist Translation Idioms: <a href="https://archive.org/details/the-buddhist-conquest-of-china" target="_blank" rel="noopener noreferrer">The Buddhist Conquest of China: The Spread and Adaptation of Buddhism in Early Medieval China (Erik Zürcher, Brill)</a> - The landmark study examining the cultural and linguistic adaptation of Indian Buddhist concepts into early medieval Chinese prose.</p>
+<p>Dunhuang Vernacular Manuscripts: <a href="https://books.google.com/books?isbn=9780674868151" target="_blank" rel="noopener noreferrer">T'ang Transformation Texts (Victor H. Mair, Harvard University Asia Center)</a> - A seminal monograph analyzing the rise of vernacularized narrative prose (bianwen) and colloquial registers preserved in the Dunhuang manuscript cache.</p>
+<p>Literary Sinitic in the Sinosphere: <a href="https://books.google.com/books?isbn=9780198797821" target="_blank" rel="noopener noreferrer">Languages, Scripts, and Chinese Texts in East Asia (Peter Kornicki, Oxford University Press)</a> - An indispensable cross-regional study exploring how Classical Chinese operated as a shared literary medium in Japan, Korea, and Vietnam alongside vernacular reading practices.</p>
+<p>Literary Sinitic in the Sinosphere: <a href="https://books.google.com/books?isbn=9784930689849" target="_blank" rel="noopener noreferrer">An Introduction to Japanese Kanbun (Akira Komai and Thomas H. Rohlich, University of Nagoya Press)</a> - A practical, structured textbook teaching the syntactical reordering marks (kunten) and Japanese glossing techniques (kundoku) used to read Classical Chinese throughout East Asian history.</p>
+<h2 id="digital-sinology-computational-philology-and-spatial-analysis">Digital Sinology, Computational Philology, and Spatial Analysis</h2>
+<p>This track introduces computational methods for analyzing pre-modern Chinese texts, including programmatic text mining, named-entity extraction, prosopographical network analysis, and historical GIS.</p>
+<p>Programmatic Text Mining and Corpus APIs: <a href="https://dsturgeon.net/tutorials/" target="_blank" rel="noopener noreferrer">Classical Chinese Digital Humanities Tutorials (Donald Sturgeon, Digital Sinology)</a> - A free series of interactive tutorials and Python Jupyter notebooks designed specifically for humanities scholars to query classical corpora via the Chinese Text Project API.</p>
+<p>Named Entity Recognition and Automated Tagging: <a href="https://dh.chinese-empires.eu/markus/" target="_blank" rel="noopener noreferrer">MARKUS: Text Analysis and Reading Platform (Hilde De Weerdt and Brent Ho, Leiden University)</a> - A specialized digital platform with integrated video tutorials for automated extraction and markup of personal names, official titles, and place names in classical texts.</p>
+<p>Prosopography and Historical Social Networks: <a href="https://www.youtube.com/watch?v=XQGJKmljiik" target="_blank" rel="noopener noreferrer">CBDB Computational Methods for Chinese History (China Biographical Database Project, Harvard University / YouTube)</a> - A recorded university workshop providing step-by-step instruction on querying the China Biographical Database, exporting relational datasets, and conducting social network analysis.</p>
+<p>Historical GIS and Spatial Infrastructure: <a href="https://chgis.fas.harvard.edu/" target="_blank" rel="noopener noreferrer">China Historical GIS (Harvard University and Fudan University)</a> - A free spatial data infrastructure and methodological clearinghouse for mapping historical administrative units and territorial changes across imperial dynasties.</p>
+    </article>
+  </main>
 
 </body>
 </html>

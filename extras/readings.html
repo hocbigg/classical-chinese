@@ -1,88 +1,489 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="light dark">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
 
-<title>Extra Reading</title>
-<link rel="stylesheet" href="/classical-chinese/style.css">
-<meta name="description" content="">
+  <title>Great Readings in Classical Chinese</title>
+  <meta name="description" content="Great Readings in Classical Chinese curriculum by hocbigg.">
+  <meta name="author" content="hocbigg">
 
-<link rel="canonical" href="https://hocbigg.github.io/classical-chinese/">
+  <link rel="canonical" href="https://hocbigg.github.io/classical-chinese/extras/readings.html">
+  <meta property="og:title" content="Great Readings in Classical Chinese">
+  <meta property="og:description" content="Great Readings in Classical Chinese curriculum by hocbigg.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://hocbigg.github.io/classical-chinese/extras/readings.html">
+  <link rel="icon" href="https://hocbigg.github.io/images/favicon.ico">
 
-<meta property="og:title" content="Extra Reading">
-<meta property="og:description" content="">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://hocbigg.github.io/classical-chinese/">
-<meta name="author" content="hocbigg">
-<link rel="icon" href="https://hocbigg.github.io/images/favicon.ico">
+  <style>
+:root {
+  color-scheme: light dark;
+
+  --bg: #ffffff;
+  --fg: #1a1a1a;
+  --muted: #595959;
+  --border: #e0e0e0;
+  --th-bg: #f6f8fa;
+  --code-bg: #f4f4f4;
+  --link: #0969da;
+  --focus-ring: #0969da;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0d1117;
+    --fg: #e6edf3;
+    --muted: #8b949e;
+    --border: #30363d;
+    --th-bg: #161b22;
+    --code-bg: #161b22;
+    --link: #58a6ff;
+    --focus-ring: #58a6ff;
+  }
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 1.5rem auto;
+  max-width: 60rem;
+  padding: 0 1rem 3.5rem;
+  background-color: var(--bg);
+  color: var(--fg);
+  font: 1.15rem/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  
+  /* Cú pháp hiện đại thay thế cho word-wrap */
+  overflow-wrap: break-word;
+}
+
+.site-header {
+  margin-bottom: 2.5rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 1rem;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  gap: 0.5rem 1.25rem;
+  font-size: 1rem;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--muted);
+  font-weight: 500;
+}
+
+nav a:hover, 
+nav a:focus-visible {
+  color: var(--fg);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+nav .nav-brand {
+  color: var(--fg);
+  font-weight: 700;
+  margin-right: 0.5rem;
+}
+
+.skip-link {
+  position: absolute;
+  transform: translateY(-150%);
+  left: 1rem;
+  background: var(--fg);
+  color: var(--bg);
+  padding: 0.5rem 1rem;
+  z-index: 100;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 4px;
+  transition: transform 0.2s ease;
+}
+
+.skip-link:focus {
+  transform: translateY(1rem);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 3px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  line-height: 1.3;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  color: var(--fg);
+  font-weight: 600;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-top: 0;
+}
+
+h2 {
+  font-size: 2rem;
+  padding-bottom: 0.3em;
+  border-bottom: 1px solid var(--border);
+}
+
+h3 {
+  font-size: 1.5rem;
+}
+
+h4 {
+  font-size: 1.25rem;
+}
+
+h5 {
+  font-size: 1.15rem;
+}
+
+h6 {
+  font-size: 1rem;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+p, ul, ol, blockquote, table {
+  margin-top: 0;
+  margin-bottom: 1.25rem;
+}
+
+li > ul,
+li > ol {
+  margin-top: 0.25rem;
+  margin-bottom: 0;
+}
+
+li {
+  margin-bottom: 0.25rem;
+}
+
+a {
+  color: var(--link);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+a:has(img) {
+  text-decoration: none;
+}
+
+.page-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.page-header .page-subtitle {
+  color: var(--muted);
+  font-size: 1.15rem;
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.page-header img {
+  margin: 0 auto 1rem;
+  display: block;
+}
+
+code {
+  font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+  font-size: 0.875em;
+  background-color: var(--code-bg);
+  padding: 0.2em 0.4em;
+  border-radius: 4px;
+  border: 1px solid var(--border);
+}
+
+pre {
+  background-color: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 1rem;
+  overflow-x: auto;
+  tab-size: 2;
+}
+
+pre code {
+  background: transparent;
+  padding: 0;
+  border: none;
+  font-size: 0.9rem;
+  border-radius: 0;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+  margin-bottom: 1.5rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+th, td {
+  border: 1px solid var(--border);
+  padding: 0.6rem 0.75rem;
+  vertical-align: top;
+}
+
+th {
+  background-color: var(--th-bg);
+  font-weight: 600;
+}
+
+blockquote {
+  margin-inline: 0;
+  border-left: 4px solid var(--border);
+  padding-left: 1rem;
+  color: var(--muted);
+  font-style: italic;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  body {
+    max-width: none;
+    color: #000;
+    background: #fff;
+  }
+  .skip-link, nav {
+    display: none;
+  }
+}
+  </style>
 </head>
-
 <body>
 
-<nav>
-<a href="/">Hocbigg</a>
-<a href="/classical-chinese/">Classical-Chinese</a>
-<a href="/classical-chinese/advanced_topics.html">Advanced Topics</a>
-<a href="/classical-chinese/extras/courses.html">Extra Courses</a>
-<a href="/classical-chinese/extras/readings.html">Extra Reading</a>
-<a href="https://github.com/hocbigg/classical-chinese/" target="_blank">View on Github</a>
-</nav>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
-<main>
-<article>
+  <header class="site-header">
+    <nav aria-label="Main Navigation">
+    <ul>
+      <li><a href="https://hocbigg.github.io/" class="nav-brand">Hocbigg</a></li>
+      <li><a href="/classical-chinese/">Classical Chinese</a></li>
+      <li><a href="/classical-chinese/advanced_topics.html">Advanced Topics</a></li>
+      <li><a href="/classical-chinese/extras/readings.html">Extra Readings</a></li>
+      <li><a href="/classical-chinese/extras/courses.html">Extra Courses</a></li>
+      <li><a href="/classical-chinese/resources.html">Resources</a></li>
+      <li><a href="https://github.com/hocbigg/classical-chinese" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> (opens in new tab)</span></a></li>
+    </ul>
+    </nav>
+  </header>
 
-<h1 id="extra-reading">Extra Reading</h1>
-<p>This document consists of great books or articles on Classical Chinese.
-Some are here because there is a course covering the same material;
-some are just great books that you should read at some point in your career.</p>
-<p>Once you have made it through most of the curriculum, knowing whether a book is worth your time will become easier.
-Or, if you are struggling in one of the courses, perhaps reading a book on the subject will help.</p>
-<h2 id="language-and-grammar">Language and Grammar</h2>
-<table>
+  <main id="main-content">
+    <article>
+
+<h1 id="great-readings-in-classical-chinese">Great Readings in Classical Chinese</h1>
+<p>This curated reading list gathers field-defining monographs, seminal theoretical essays, and landmark philological studies in Classical Chinese. Moving beyond introductory pedagogical grammars, these works illuminate how master scholars decipher ancient scripts, reconstruct archaic phonology and syntax, interpret classical aesthetics, and analyze the transnational spread of Literary Sinitic.</p>
+<h2 id="early-thought-argumentation-and-philosophical-syntax">Early Thought, Argumentation, and Philosophical Syntax</h2>
+<p>These readings examine how early Chinese thinkers conceptualized truth, dialectic, and ritual action, paying close attention to the philosophical grammar, semantic categorization, and rhetorical strategies of Pre-Qin texts.</p>
+<div class="table-wrapper" tabindex="0" role="region" aria-label="Scrollable table"><table>
 <thead>
 <tr>
-<th style="text-align: left;">Name</th>
-<th style="text-align: center;">Author(s)</th>
+<th style="text-align: left;">Title</th>
+<th style="text-align: left;">Author(s)</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td style="text-align: left;"><a target="_blank" rel="noopener noreferrer" href="https://www.amazon.com/Classical-Chinese-Reader-Naiying-Yuan/dp/0691174571">Classical Chinese: A Basic Reader</a></td>
-<td style="text-align: center;">Naiying Yuan, Haitao Tang, James Geiss</td>
+<td style="text-align: left;"><a href="https://archive.org/details/disputersoftaoph0000grah_z2m6" target="_blank" rel="noopener noreferrer"><em>Disputers of the Tao: Philosophical Argument in Ancient China</em></a></td>
+<td style="text-align: left;">A. C. Graham</td>
 </tr>
 <tr>
-<td style="text-align: left;"><a target="_blank" rel="noopener noreferrer" href="https://www.amazon.com/Practical-Primer-Literary-Chinese/dp/067402270X">A New Practical Primer of Literary Chinese</a></td>
-<td style="text-align: center;">Paul Rouzer</td>
+<td style="text-align: left;"><a href="https://archive.org/details/science-civilisation-china-vol-7-part-1" target="_blank" rel="noopener noreferrer"><em>Language and Logic</em> (Science and Civilisation in China, Vol. 7, Part 1)</a></td>
+<td style="text-align: left;">Christoph Harbsmeier</td>
 </tr>
 <tr>
-<td style="text-align: left;"><a target="_blank" rel="noopener noreferrer" href="https://www.amazon.com/Classical-Chinese-Everyone-Guide-Beginners/dp/1624668216">Classical Chinese for Everyone</a></td>
-<td style="text-align: center;">Bryan W. Van Norden</td>
+<td style="text-align: left;"><a href="https://books.google.com/books?isbn=9781938421549" target="_blank" rel="noopener noreferrer"><em>Language and Logic in Ancient China</em></a></td>
+<td style="text-align: left;">Chad Hansen</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://archive.org/details/confuciusthesecul00fing" target="_blank" rel="noopener noreferrer"><em>Confucius: The Secular as Sacred</em></a></td>
+<td style="text-align: left;">Herbert Fingarette</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://archive.org/details/thinkingthroughc0000hall" target="_blank" rel="noopener noreferrer"><em>Thinking Through Confucius</em></a></td>
+<td style="text-align: left;">David L. Hall, Roger T. Ames</td>
 </tr>
 </tbody>
-</table>
-<h2 id="philosophy-and-anthologies">Philosophy and Anthologies</h2>
-<table>
+</table></div>
+<h2 id="philology-paleography-and-textual-stratification">Philology, Paleography, and Textual Stratification</h2>
+<p>These studies explore the material history of early Chinese texts, tracing character evolution across oracle bones, bronze vessels, and excavated bamboo slips, while unpacking the methodologies of textual collation and evidential scholarship.</p>
+<div class="table-wrapper" tabindex="0" role="region" aria-label="Scrollable table"><table>
 <thead>
 <tr>
-<th style="text-align: left;">Name</th>
-<th style="text-align: center;">Author(s)</th>
+<th style="text-align: left;">Title</th>
+<th style="text-align: left;">Author(s)</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td style="text-align: left;"><a target="_blank" rel="noopener noreferrer" href="https://www.amazon.com/Sources-Chinese-Tradition-Vol-Introduction/dp/0231109393">Sources of Chinese Tradition, Vol. 1</a></td>
-<td style="text-align: center;">Wm. Theodore de Bary, Irene Bloom (compilers)</td>
+<td style="text-align: left;"><a href="https://books.google.com/books?isbn=9781557290717" target="_blank" rel="noopener noreferrer"><em>Chinese Writing</em></a></td>
+<td style="text-align: left;">Qiu Xigui (trans. Gilbert L. Mattos, Jerry Norman)</td>
 </tr>
 <tr>
-<td style="text-align: left;"><a target="_blank" rel="noopener noreferrer" href="https://www.amazon.com/Columbia-Anthology-Traditional-Chinese-Literature/dp/0231074298">The Columbia Anthology of Traditional Chinese Literature</a></td>
-<td style="text-align: center;">Victor H. Mair (editor)</td>
+<td style="text-align: left;"><a href="https://archive.org/details/sourcesofshanghi0000keig" target="_blank" rel="noopener noreferrer"><em>Sources of Shang History: The Oracle-Bone Inscriptions of Bronze Age China</em></a></td>
+<td style="text-align: left;">David N. Keightley</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://books.google.com/books?isbn=9780520070288" target="_blank" rel="noopener noreferrer"><em>Sources of Western Zhou History: Inscribed Bronze Vessels</em></a></td>
+<td style="text-align: left;">Edward L. Shaughnessy</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://archive.org/details/rewritingearlych0000shau" target="_blank" rel="noopener noreferrer"><em>Rewriting Early Chinese Texts</em></a></td>
+<td style="text-align: left;">Edward L. Shaughnessy</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://books.google.com/books?isbn=9780940490789" target="_blank" rel="noopener noreferrer"><em>The Origin and Early Development of the Chinese Writing System</em></a></td>
+<td style="text-align: left;">William G. Boltz</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://books.google.com/books?isbn=9780674005914" target="_blank" rel="noopener noreferrer"><em>From Philosophy to Philology: Intellectual and Social Aspects of Change in Late Imperial China</em></a></td>
+<td style="text-align: left;">Benjamin A. Elman</td>
 </tr>
 </tbody>
-</table>
-</article>
-</main>
+</table></div>
+<h2 id="historical-phonology-and-sinological-linguistics">Historical Phonology and Sinological Linguistics</h2>
+<p>These works reconstruct the sound systems of Old and Middle Chinese, demonstrating how archaic rhyming categories, fanqie spellings, and historical morphology inform textual dating, poetic metrics, and phonetic loan characters.</p>
+<div class="table-wrapper" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Title</th>
+<th style="text-align: left;">Author(s)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><a href="https://archive.org/details/soundsymbolinchi00karluoft" target="_blank" rel="noopener noreferrer"><em>Sound and Symbol in Chinese</em></a></td>
+<td style="text-align: left;">Bernhard Karlgren</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://books.google.com/books?isbn=9780774801928" target="_blank" rel="noopener noreferrer"><em>Middle Chinese: A Study in Historical Phonology</em></a></td>
+<td style="text-align: left;">Edwin G. Pulleyblank</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://books.google.com/books?isbn=9783110123241" target="_blank" rel="noopener noreferrer"><em>A Handbook of Old Chinese Phonology</em></a></td>
+<td style="text-align: left;">William H. Baxter</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://books.google.com/books?isbn=9780199945375" target="_blank" rel="noopener noreferrer"><em>Old Chinese: A New Reconstruction</em></a></td>
+<td style="text-align: left;">William H. Baxter, Laurent Sagart</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://books.google.com/books?isbn=9780521296533" target="_blank" rel="noopener noreferrer"><em>Chinese</em> (Cambridge Language Surveys)</a></td>
+<td style="text-align: left;">Jerry Norman</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="poetics-hermeneutics-and-literary-form">Poetics, Hermeneutics, and Literary Form</h2>
+<p>These critical studies interrogate the mechanics of Classical Chinese verse, parallel prose, and ancient-style essays, analyzing how syntactic brevity, parallelism, and indigenous hermeneutic frameworks distinguish Chinese literary theory from Western mimesis.</p>
+<div class="table-wrapper" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Title</th>
+<th style="text-align: left;">Author(s)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><a href="https://archive.org/details/traditionalchine0000owen" target="_blank" rel="noopener noreferrer"><em>Traditional Chinese Poetry and Poetics: Omen of the World</em></a></td>
+<td style="text-align: left;">Stephen Owen</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://archive.org/details/artofchinesepoet0000liuj" target="_blank" rel="noopener noreferrer"><em>The Art of Chinese Poetry</em></a></td>
+<td style="text-align: left;">James J. Y. Liu</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://archive.org/details/propensityofthin0000jull" target="_blank" rel="noopener noreferrer"><em>The Propensity of Things: Toward a History of Efficacy in China</em></a></td>
+<td style="text-align: left;">François Jullien (trans. Janet Lloyd)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://books.google.com/books?isbn=9780804726672" target="_blank" rel="noopener noreferrer"><em>The End of the Chinese 'Middle Ages': Essays in Mid-Tang Literary Culture</em></a></td>
+<td style="text-align: left;">Stephen Owen</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://books.google.com/books?isbn=9780804720748" target="_blank" rel="noopener noreferrer"><em>The Problem of a Chinese Aesthetic</em></a></td>
+<td style="text-align: left;">Haun Saussy</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="sinitic-transnationalism-translation-and-comparative-philology">Sinitic Transnationalism, Translation, and Comparative Philology</h2>
+<p>These readings investigate Literary Sinitic as a cosmopolitan writing system across East Asia, exploring Buddhist translational adaptations, vernacular transformations, and the interpretive challenges of rendering classical syntax into modern languages.</p>
+<div class="table-wrapper" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Title</th>
+<th style="text-align: left;">Author(s)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><a href="https://books.google.com/books?isbn=9780198797821" target="_blank" rel="noopener noreferrer"><em>Languages, Scripts, and Chinese Texts in East Asia</em></a></td>
+<td style="text-align: left;">Peter Kornicki</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://archive.org/details/the-buddhist-conquest-of-china" target="_blank" rel="noopener noreferrer"><em>The Buddhist Conquest of China: The Spread and Adaptation of Buddhism in Early Medieval China</em></a></td>
+<td style="text-align: left;">Erik Zürcher</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://books.google.com/books?isbn=9789004263291" target="_blank" rel="noopener noreferrer"><em>Late Han Vernacular Elements in the Earliest Buddhist Translations</em> (in <em>Buddhism in China</em>)</a></td>
+<td style="text-align: left;">Erik Zürcher</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://books.google.com/books?isbn=9780674868151" target="_blank" rel="noopener noreferrer"><em>T'ang Transformation Texts: A Study of the Buddhist Contribution to the Rise of Vernacular Fiction and Drama in China</em></a></td>
+<td style="text-align: left;">Victor H. Mair</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://books.google.com/books?isbn=9780811226202" target="_blank" rel="noopener noreferrer"><em>19 Ways of Looking at Wang Wei (with More Ways)</em></a></td>
+<td style="text-align: left;">Eliot Weinberger, Octavio Paz</td>
+</tr>
+</tbody>
+</table></div>
+    </article>
+  </main>
 
 </body>
 </html>

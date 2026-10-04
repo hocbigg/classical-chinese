@@ -1,107 +1,368 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="light dark">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
 
-<title>Comprehensive Free Resources for Self-Study in Classical Chinese</title>
-<link rel="stylesheet" href="/classical-chinese/style.css">
-<meta name="description" content="">
+  <title>Resources</title>
+  <meta name="description" content="Resources curriculum by hocbigg.">
+  <meta name="author" content="hocbigg">
 
-<link rel="canonical" href="https://hocbigg.github.io/classical-chinese/">
+  <link rel="canonical" href="https://hocbigg.github.io/classical-chinese/resources.html">
+  <meta property="og:title" content="Resources">
+  <meta property="og:description" content="Resources curriculum by hocbigg.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://hocbigg.github.io/classical-chinese/resources.html">
+  <link rel="icon" href="https://hocbigg.github.io/images/favicon.ico">
 
-<meta property="og:title" content="Comprehensive Free Resources for Self-Study in Classical Chinese">
-<meta property="og:description" content="">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://hocbigg.github.io/classical-chinese/">
-<meta name="author" content="hocbigg">
-<link rel="icon" href="https://hocbigg.github.io/images/favicon.ico">
+  <style>
+:root {
+  color-scheme: light dark;
+
+  --bg: #ffffff;
+  --fg: #1a1a1a;
+  --muted: #595959;
+  --border: #e0e0e0;
+  --th-bg: #f6f8fa;
+  --code-bg: #f4f4f4;
+  --link: #0969da;
+  --focus-ring: #0969da;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0d1117;
+    --fg: #e6edf3;
+    --muted: #8b949e;
+    --border: #30363d;
+    --th-bg: #161b22;
+    --code-bg: #161b22;
+    --link: #58a6ff;
+    --focus-ring: #58a6ff;
+  }
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 1.5rem auto;
+  max-width: 60rem;
+  padding: 0 1rem 3.5rem;
+  background-color: var(--bg);
+  color: var(--fg);
+  font: 1.15rem/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  
+  /* Cú pháp hiện đại thay thế cho word-wrap */
+  overflow-wrap: break-word;
+}
+
+.site-header {
+  margin-bottom: 2.5rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 1rem;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  gap: 0.5rem 1.25rem;
+  font-size: 1rem;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--muted);
+  font-weight: 500;
+}
+
+nav a:hover, 
+nav a:focus-visible {
+  color: var(--fg);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+nav .nav-brand {
+  color: var(--fg);
+  font-weight: 700;
+  margin-right: 0.5rem;
+}
+
+.skip-link {
+  position: absolute;
+  transform: translateY(-150%);
+  left: 1rem;
+  background: var(--fg);
+  color: var(--bg);
+  padding: 0.5rem 1rem;
+  z-index: 100;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 4px;
+  transition: transform 0.2s ease;
+}
+
+.skip-link:focus {
+  transform: translateY(1rem);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 3px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  line-height: 1.3;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  color: var(--fg);
+  font-weight: 600;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-top: 0;
+}
+
+h2 {
+  font-size: 2rem;
+  padding-bottom: 0.3em;
+  border-bottom: 1px solid var(--border);
+}
+
+h3 {
+  font-size: 1.5rem;
+}
+
+h4 {
+  font-size: 1.25rem;
+}
+
+h5 {
+  font-size: 1.15rem;
+}
+
+h6 {
+  font-size: 1rem;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+p, ul, ol, blockquote, table {
+  margin-top: 0;
+  margin-bottom: 1.25rem;
+}
+
+li > ul,
+li > ol {
+  margin-top: 0.25rem;
+  margin-bottom: 0;
+}
+
+li {
+  margin-bottom: 0.25rem;
+}
+
+a {
+  color: var(--link);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+a:has(img) {
+  text-decoration: none;
+}
+
+.page-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.page-header .page-subtitle {
+  color: var(--muted);
+  font-size: 1.15rem;
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.page-header img {
+  margin: 0 auto 1rem;
+  display: block;
+}
+
+code {
+  font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+  font-size: 0.875em;
+  background-color: var(--code-bg);
+  padding: 0.2em 0.4em;
+  border-radius: 4px;
+  border: 1px solid var(--border);
+}
+
+pre {
+  background-color: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 1rem;
+  overflow-x: auto;
+  tab-size: 2;
+}
+
+pre code {
+  background: transparent;
+  padding: 0;
+  border: none;
+  font-size: 0.9rem;
+  border-radius: 0;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+  margin-bottom: 1.5rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+th, td {
+  border: 1px solid var(--border);
+  padding: 0.6rem 0.75rem;
+  vertical-align: top;
+}
+
+th {
+  background-color: var(--th-bg);
+  font-weight: 600;
+}
+
+blockquote {
+  margin-inline: 0;
+  border-left: 4px solid var(--border);
+  padding-left: 1rem;
+  color: var(--muted);
+  font-style: italic;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  body {
+    max-width: none;
+    color: #000;
+    background: #fff;
+  }
+  .skip-link, nav {
+    display: none;
+  }
+}
+  </style>
 </head>
-
 <body>
 
-<nav>
-<a href="/">Hocbigg</a>
-<a href="/classical-chinese/">Classical-Chinese</a>
-<a href="/classical-chinese/advanced_topics.html">Advanced Topics</a>
-<a href="/classical-chinese/extras/courses.html">Extra Courses</a>
-<a href="/classical-chinese/extras/readings.html">Extra Reading</a>
-<a href="https://github.com/hocbigg/classical-chinese/" target="_blank">View on Github</a>
-</nav>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
-<main>
-<article>
+  <header class="site-header">
+    <nav aria-label="Main Navigation">
+    <ul>
+      <li><a href="https://hocbigg.github.io/" class="nav-brand">Hocbigg</a></li>
+      <li><a href="/classical-chinese/">Classical Chinese</a></li>
+      <li><a href="/classical-chinese/advanced_topics.html">Advanced Topics</a></li>
+      <li><a href="/classical-chinese/extras/readings.html">Extra Readings</a></li>
+      <li><a href="/classical-chinese/extras/courses.html">Extra Courses</a></li>
+      <li><a href="/classical-chinese/resources.html">Resources</a></li>
+      <li><a href="https://github.com/hocbigg/classical-chinese" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> (opens in new tab)</span></a></li>
+    </ul>
+    </nav>
+  </header>
 
-<h1 id="comprehensive-free-resources-for-self-study-in-classical-chinese">Comprehensive Free Resources for Self-Study in Classical Chinese</h1>
-<p>This resource page compiles high-quality, freely available online materials for learning <strong>Classical Chinese</strong> (文言文). Resources are organized by practical learning categories to support progressive skill development: building vocabulary, mastering grammar, engaging in extensive reading, practicing composition, and understanding cultural/historical context. (Listening is not applicable, as Classical Chinese is primarily a written literary language with no standardized modern pronunciation for spoken practice.)</p>
+  <main id="main-content">
+    <article>
+
+<h1 id="resources">Resources</h1>
+<p>This resource page compiles high-quality, freely available online materials for learning <strong>Classical Chinese</strong> (文言文). Resources are organized by practical learning categories to support progressive skill development: building vocabulary, mastering grammar, engaging in extensive reading, practicing composition, and understanding cultural/historical context.</p>
 <h2 id="vocabulary">Vocabulary</h2>
 <ul>
-<li>
-<p><strong><a target="_blank" rel="noopener noreferrer" href="https://ctext.org/dictionary.pl?if=en">Chinese Text Project Dictionary</a></strong><br />
-  An integrated dictionary drawing from classical sources, with definitions, examples from ancient texts, and character breakdowns—ideal for looking up words in context.</p>
-</li>
-<li>
-<p><strong><a target="_blank" rel="noopener noreferrer" href="https://en.wikiversity.org/wiki/Classical_Chinese/Vocabulary">Wikiversity Classical Chinese Vocabulary</a></strong><br />
-  A structured list of basic verbs, nouns, pronouns, adjectives, and grammatical particles with Mandarin pronunciations and explanations.</p>
-</li>
+<li><a href="https://ctext.org/dictionary.pl?if=en" target="_blank" rel="noopener noreferrer">Chinese Text Project Dictionary</a> - An integrated dictionary drawing directly from classical sources, offering definitions, early text occurrences, and character radical breakdowns in context.</li>
+<li><a href="https://www.zdic.net/" target="_blank" rel="noopener noreferrer">Zdic / 汉典</a> - A comprehensive Chinese character and classical dictionary featuring Kangxi Dictionary (<em>Kangxi Zidian</em>) definitions, <em>Shuowen Jiezi</em> etymologies, variant forms, and historical phonology.</li>
+<li><a href="https://chinesenotes.com/" target="_blank" rel="noopener noreferrer">Chinese Notes Dictionary &amp; Digital Library</a> - A dedicated digital lexicon and corpus reader for Literary Chinese featuring English equivalents, part-of-speech categorization, and word-by-word glosses.</li>
+<li><a href="https://en.wikiversity.org/wiki/Classical_Chinese/Vocabulary" target="_blank" rel="noopener noreferrer">Wikiversity Classical Chinese Vocabulary</a> - A structured vocabulary list covering high-frequency nouns, verbs, pronouns, and essential grammatical particles with Mandarin pinyin and English glosses.</li>
+<li><a href="https://en.wiktionary.org/wiki/Category:Classical_Chinese_language" target="_blank" rel="noopener noreferrer">Wiktionary Classical Chinese Index</a> - An open lexical reference providing character etymologies, Middle and Old Chinese reconstructed pronunciations, and citation sentences from antiquity.</li>
 </ul>
 <h2 id="grammar">Grammar</h2>
 <ul>
-<li>
-<p><strong><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/playlist?list=PL5jBaXbT3s7pKMmU8v4p3rI7e6J2e0Z1Z">Let's Learn: Classical Chinese (YouTube Playlist)</a></strong><br />
-  A free video lecture series starting from the basics, using an out-of-copyright textbook to explain grammar, syntax, and sentence patterns step-by-step.</p>
-</li>
-<li>
-<p><strong><a target="_blank" rel="noopener noreferrer" href="https://en.wikibooks.org/wiki/Classical_Chinese">Classical Chinese Grammar Notes on Wikibooks</a></strong><br />
-  Community-contributed grammar guide covering syntax, particles, word order, and examples from classical texts.</p>
-</li>
-<li>
-<p><strong><a target="_blank" rel="noopener noreferrer" href="http://pds11.egloos.com/pds/200901/16/93/Classical_Chinese_Grammar.pdf">Outline of Classical Chinese Grammar by Edwin G. Pulleyblank (PDF)</a></strong><br />
-  A comprehensive reference grammar outlining principles of Classical Chinese syntax, with historical overview and detailed analyses.</p>
-</li>
+<li><a href="https://www.youtube.com/playlist?list=PLmp7RhkyEu0vihKsyv1xN8RZykaoe0Olb" target="_blank" rel="noopener noreferrer">Let's Learn: Classical Chinese (Colin Gorrie / YouTube)</a> - A step-by-step video lecture series working through J.J. Brandt's classical textbook to break down sentence patterns, syntax, and particles.</li>
+<li><a href="https://hdl.handle.net/2022/23480" target="_blank" rel="noopener noreferrer">Wenyanwen Primer by Robert Eno (Indiana University ScholarWorks)</a> - A complete, two-volume open-access university primer covering grammar rules, syntax notes, and graded Pre-Qin and Han reading passages.</li>
+<li><a href="https://en.wikibooks.org/wiki/Classical_Chinese" target="_blank" rel="noopener noreferrer">Classical Chinese Grammar Notes on Wikibooks</a> - A community-maintained reference guide outlining classical word order, nominal and verbal predicates, and common grammatical function words (<em>xuzi</em>).</li>
+<li><a href="https://archive.org/details/outlineofclassic0000pull" target="_blank" rel="noopener noreferrer">Outline of Classical Chinese Grammar by Edwin G. Pulleyblank (Internet Archive)</a> - The standard linguistic reference grammar detailing nominal sentence structures, verbal aspect, negation patterns, and modal particles.</li>
+<li><a href="https://archive.org/details/introductiontoli00branuoft" target="_blank" rel="noopener noreferrer">Introduction to Literary Chinese by J.J. Brandt (Internet Archive)</a> - A classic public-domain textbook providing systematic graduated grammar lessons, vocabulary tables, and illustrative readings from ancient chronicles.</li>
+<li><a href="https://archive.org/details/firstcourseinlit0000shad" target="_blank" rel="noopener noreferrer">A First Course in Literary Chinese by Harold Shadick (Internet Archive)</a> - A renowned university primer featuring an extensive grammatical outline, structural analysis exercises, and unedited reading selections.</li>
 </ul>
 <h2 id="reading-comprehensible-input">Reading &amp; Comprehensible Input</h2>
 <ul>
-<li>
-<p><strong><a target="_blank" rel="noopener noreferrer" href="https://ctext.org/">Chinese Text Project (ctext.org)</a></strong><br />
-  The largest open-access digital library of pre-modern Chinese texts, with searchable originals, parallel translations (where available), and tools for browsing classics like the Analects, Zhuangzi, and Shiji.</p>
-</li>
-<li>
-<p><strong><a target="_blank" rel="noopener noreferrer" href="https://ctext.org/resources.pl?if=en&amp;res=classical-readers">An Introduction to Literary Chinese by Michael A. Fuller (Selections and Exercises)</a></strong><br />
-  Guided readings and exercises from classic texts, cross-linked with ctext.org for authentic comprehensible input (supplement with the main library for full texts).</p>
-</li>
+<li><a href="https://ctext.org/" target="_blank" rel="noopener noreferrer">Chinese Text Project (ctext.org)</a> - The premier open-access digital repository of pre-modern Chinese texts, featuring parallel English translations, full-text search, and interlinear character lookups.</li>
+<li><a href="https://archive.org/details/anintroductionto0000full" target="_blank" rel="noopener noreferrer">An Introduction to Literary Chinese by Michael A. Fuller (Internet Archive)</a> - A widely adopted intermediate reader featuring unedited philosophical and historical texts accompanied by running glosses and syntactic analysis.</li>
+<li><a href="https://loch.hsites.harvard.edu/" target="_blank" rel="noopener noreferrer">The Library of Chinese Humanities (Harvard University / De Gruyter)</a> - An open-access bilingual series providing facing-page translations of major classical literature, complete poetry corpora, and critical annotations.</li>
+<li><a href="https://history.stanford.edu/publications/chinese-philosophical-texts" target="_blank" rel="noopener noreferrer">Chinese Philosophical Texts by Mark Edward Lewis (Stanford University)</a> - An open-access guided reader containing unedited philosophical selections from <em>Mencius</em>, <em>Zhuangzi</em>, and <em>Han Feizi</em> with running character glosses.</li>
+<li><a href="https://www.gushiwen.cn/" target="_blank" rel="noopener noreferrer">Gushiwen / 古诗文网</a> - A comprehensive collection of classical poetry, parallel prose, and ancient essays featuring modern vernacular translations, annotations, and background commentaries.</li>
+<li><a href="https://chinesenotes.com/" target="_blank" rel="noopener noreferrer">Chinese Notes Digital Library &amp; Text Reader</a> - An extensive classical library featuring an interactive mouseover reader with immediate vocabulary lookups and grammatical explanations.</li>
+<li><a href="https://zh.wikisource.org/" target="_blank" rel="noopener noreferrer">Wikisource Classical Chinese / 維基文庫</a> - A vast, community-curated archive of public-domain Chinese historical chronicles, philosophical anthologies, and literary works in traditional characters.</li>
 </ul>
 <h2 id="writing-composition">Writing &amp; Composition</h2>
 <ul>
-<li>
-<p><strong><a target="_blank" rel="noopener noreferrer" href="https://www.archchinese.com/chinese_english_dictionary.html">Arch Chinese Character Worksheets Generator</a></strong><br />
-  Free tool to generate customizable handwriting practice sheets for characters commonly found in classical texts.</p>
-</li>
-<li>
-<p><strong><a target="_blank" rel="noopener noreferrer" href="https://www.purpleculture.net/chinese_practice_sheet/">Purple Culture Chinese Practice Sheet Generator</a></strong><br />
-  Create PDF practice grids (tianzige, mizige, etc.) for writing characters and short classical passages stroke-by-stroke.</p>
-</li>
+<li><a href="https://www.archchinese.com/chinese_english_dictionary.html" target="_blank" rel="noopener noreferrer">Arch Chinese Character Worksheets Generator</a> - A customizable worksheet tool for practicing stroke order and handwriting for characters commonly found in classical prose.</li>
+<li><a href="https://www.purpleculture.net/chinese_practice_sheet/" target="_blank" rel="noopener noreferrer">Purple Culture Chinese Practice Sheet Generator</a> - A generator for creating printable practice grids (<em>tianzige</em> and <em>mizige</em>) to copy and transcribe classical passages stroke by stroke.</li>
+<li><a href="https://dh.chinese-empires.eu/markus/" target="_blank" rel="noopener noreferrer">MARKUS: Text Analysis and Reading Platform (Leiden University)</a> - A digital humanities platform designed to parse classical texts, identify named entities, and assist in structural segmentation and annotation.</li>
+<li><a href="https://www.zdic.net/" target="_blank" rel="noopener noreferrer">Zdic Radical and Stroke Search</a> - A crucial reference for checking historical glyph variants, traditional orthography, and seal script forms during text transcription.</li>
 </ul>
-<p>Covered in Reading &amp; Comprehensible Input (ctext.org for model texts to imitate in composition practice).</p>
 <h2 id="cultural-historical-context">Cultural &amp; Historical Context</h2>
 <ul>
-<li>
-<p><strong><a target="_blank" rel="noopener noreferrer" href="https://www.coursera.org/learn/classics-chinese-humanities">Classics of Chinese Humanities: Guided Readings (Coursera Audit)</a></strong><br />
-  Free-to-audit course from The Chinese University of Hong Kong with video lectures and guided readings on major philosophical texts and their historical/cultural significance.</p>
-</li>
-<li>
-<p><strong><a target="_blank" rel="noopener noreferrer" href="https://www.edx.org/learn/philosophy/tsinghua-university-new-horizons-in-chinese-philosophy-zhong-guo-zhe-xue-xin-shi-ye">New Horizons in Chinese Philosophy (edX Audit)</a></strong><br />
-  Free-to-audit course from Tsinghua University exploring pre-Qin thinkers, their ideas, and historical context through lectures and selections.</p>
-</li>
-<li>
-<p><strong><a target="_blank" rel="noopener noreferrer" href="https://archive.org/details/sourcesofchinese0001unse">Sources of Chinese Tradition (Selections on Internet Archive)</a></strong><br />
-  Excerpts from key primary sources with introductions providing cultural and historical background to classical thought and literature.</p>
-</li>
+<li><a href="https://www.coursera.org/learn/classics-chinese-humanities" target="_blank" rel="noopener noreferrer">Classics of Chinese Humanities: Guided Readings (Coursera / CUHK)</a> - A free-to-audit lecture course from The Chinese University of Hong Kong with guided readings of foundational texts, poetry, and historiography.</li>
+<li><a href="https://harvardonline.harvard.edu/course/china-humanities-individual-chinese-culture" target="_blank" rel="noopener noreferrer">China Humanities: The Individual in Chinese Culture (Harvard Online / edX)</a> - A free-to-audit course exploring self-cultivation, poetry, historiography, and intellectual traditions taught by leading Harvard Sinologists.</li>
+<li><a href="https://pll.harvard.edu/course/chinas-political-and-intellectual-foundations-sage-kings-confucius" target="_blank" rel="noopener noreferrer">China’s Political and Intellectual Foundations (Harvard Online / edX)</a> - A course examining the Warring States period, the Hundred Schools of Thought, and early statecraft that shaped classical writing.</li>
+<li><a href="https://www.edx.org/learn/philosophy/tsinghua-university-new-horizons-in-chinese-philosophy-zhong-guo-zhe-xue-xin-shi-ye" target="_blank" rel="noopener noreferrer">New Horizons in Chinese Philosophy (edX / Tsinghua University)</a> - A free-to-audit course exploring early Chinese intellectual debates, core philosophical terms, and their conceptual developments.</li>
+<li><a href="https://archive.org/details/sourcesofchinese0001unse" target="_blank" rel="noopener noreferrer">Sources of Chinese Tradition (Internet Archive)</a> - A landmark sourcebook providing primary texts in translation alongside introductions to pre-modern Chinese society, religion, and thought.</li>
+<li><a href="https://religiousstudies.stanford.edu/primer-chinese-buddhist-writings" target="_blank" rel="noopener noreferrer">A Primer in Chinese Buddhist Writings by John Kieschnick (Stanford University)</a> - An open courseware reader covering the history, translation dynamics, and distinctive linguistic register of medieval Chinese Buddhist prose.</li>
 </ul>
-<p>These resources are selected for accessibility, reliability, and direct relevance to Classical Chinese. Start with Vocabulary and Grammar, then progress to Reading for immersion, using Writing tools for reinforcement and Context materials for deeper understanding. Regular daily practice with ctext.org texts is highly recommended for fluency.</p>
-</article>
-</main>
+    </article>
+  </main>
 
 </body>
 </html>
