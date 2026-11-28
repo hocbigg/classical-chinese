@@ -28,6 +28,7 @@ This resource page compiles high-quality, freely available online materials for 
 - [Gushiwen / 古诗文网](https://www.gushiwen.cn/) - A comprehensive collection of classical poetry, parallel prose, and ancient essays featuring modern vernacular translations, annotations, and background commentaries.
 - [Chinese Notes Digital Library & Text Reader](https://chinesenotes.com/) - An extensive classical library featuring an interactive mouseover reader with immediate vocabulary lookups and grammatical explanations.
 - [Wikisource Classical Chinese / 維基文庫](https://zh.wikisource.org/) - A vast, community-curated archive of public-domain Chinese historical chronicles, philosophical anthologies, and literary works in traditional characters.
+- [The Ask Yi I Ching](https://askyi.app/i-ching-pdf/) - The Ask Yi I Ching, translated by manpo. It sets the Chinese and English of all 64 hexagram and line statements side by side, with readings mainly following Huang Shouqi and Zhang Shanwen's Zhouyi yizhu, and it is free under CC BY 4.0 ([Suggested by manpo](https://github.com/hocbigg/classical-chinese/issues/1)).
 
 ## Writing & Composition
 
